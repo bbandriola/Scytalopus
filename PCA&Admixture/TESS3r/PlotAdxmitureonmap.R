@@ -1,3 +1,43 @@
+# infos about the version of R and R packages used 
+#
+#R version 4.3.3 (2024-02-29)
+#Platform: x86_64-conda-linux-gnu (64-bit)
+#Running under: Ubuntu 25.04
+
+#Matrix products: default
+#BLAS/LAPACK: /apps/conda/bandriola/envs/R/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+#locale:
+# [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+# [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+# [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+# [10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+# time zone: America/Sao_Paulo
+# tzcode source: system (glibc)
+
+# attached base packages:
+# [1] stats     graphics  grDevices utils     datasets  methods   base     
+
+# other attached packages:
+# [1] rnaturalearthdata_1.0.0 rnaturalearth_1.2.0     ggspatial_1.1.10       
+# [4] ggplot2_4.0.1           fields_17.1             RColorBrewer_1.1-3     
+# [7] viridisLite_0.4.2       spam_2.11-1             terra_1.8-93           
+#[10] sf_1.0-16              
+
+#loaded via a namespace (and not attached):
+# [1] gtable_0.3.6       dplyr_1.1.4        compiler_4.3.3     maps_3.4.3        
+# [5] tidyselect_1.2.1   Rcpp_1.1.0         textshaping_1.0.1  systemfonts_1.2.3 
+# [9] scales_1.4.0       R6_2.6.1           generics_0.1.4     classInt_0.4-11   
+#[13] dotCall64_1.2      tibble_3.3.0       units_0.8-7        svglite_2.2.1     
+#[17] DBI_1.2.3          pillar_1.11.1      rlang_1.1.6        S7_0.2.1          
+#[21] cli_3.6.5          withr_3.0.2        magrittr_2.0.4     class_7.3-23      
+#[25] grid_4.3.3         lifecycle_1.0.4    vctrs_0.6.5        KernSmooth_2.23-26
+#[29] proxy_0.4-27       glue_1.8.0         farver_2.1.2       codetools_0.2-20  
+#[33] ragg_1.3.3         abind_1.4-8        e1071_1.7-16       tools_4.3.3       
+#[37] pkgconfig_2.0.3  
+
+
 ############################################################
 # Admixture_map.R
 # Map an ADMIXTURE Q matrix (K = 5) with smooth ancestry gradients.
